@@ -1,0 +1,5 @@
+journal-app/
+├── index.html          # Main HTML file
+├── style.css          # CSS styling with dark/light modes
+├── script.js          # JavaScript functionality
+└── README.md          # Instructions for GitHub
